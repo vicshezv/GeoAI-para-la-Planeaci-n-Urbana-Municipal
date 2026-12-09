@@ -1,0 +1,5 @@
+# Productos generados por el notebook
+salidas/
+*.zip
+.ipynb_checkpoints/
+__pycache__/
