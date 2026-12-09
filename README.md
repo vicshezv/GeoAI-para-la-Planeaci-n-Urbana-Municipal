@@ -2,11 +2,13 @@
 
 **Detecta, cuantifica y cartografía las edificaciones de cualquier municipio de México con Inteligencia Artificial y datos abiertos, desde tu navegador.**
 
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vicshezv/GeoAI-para-la-Planeaci-n-Urbana-Municipal/blob/main/GEOAI%20PARA%20LA%20PLANEACI%C3%93N%20URBANA%20MUNICIPAL.ipynb)
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vicshezv/GeoAI-para-la-Planeaci-n-Urbana-Municipal/blob/main/GEOAI_PARA_LA_PLANEACI%C3%93N_URBANA_MUNICIPAL.ipynb)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![Google Earth Engine](https://img.shields.io/badge/Google%20Earth%20Engine-API-green)
 ![Datos](https://img.shields.io/badge/Datos-Open%20Buildings%20%7C%20INEGI-5A283D)
 
+
+**Autor:** Victor M. Sánchez Vega · [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--6830--0711-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0007-6830-0711)
 
 Material del **Seminario Virtual INAFED: *Inteligencia artificial aplicada a la planeación urbana*** (diciembre de 2026).
 
@@ -88,13 +90,11 @@ Usa **la misma cuenta** para abrir Colab y para el proyecto de Earth Engine. Con
 ## 📁 Estructura del repositorio
 
 ```
-├── GEOAI PARA LA PLANEACIÓN URBANA MUNICIPAL.ipynb   ← notebook principal
-├── README.md                                         ← esta guía
-└── img/                                              ← (opcional) capturas para la guía
+├── GEOAI_PARA_LA_PLANEACIÓN_URBANA_MUNICIPAL.ipynb   ← notebook principal (sin salidas)
+├── README.md                                          ← esta guía
+└── .gitignore
 ```
 
-> 💡 **Recomendación:** los nombres con espacios y acentos funcionan, pero complican los enlaces.
-> Si quieres un enlace más limpio, renombra el archivo a `GEOAI_planeacion_urbana_municipal.ipynb` y actualiza el enlace del botón de Colab.
 
 ---
 
@@ -283,10 +283,12 @@ Empaqueta la carpeta `salidas/` en un solo `.zip` y lo descarga.
 
 ## 👤 Autoría y cómo citar
 
-> ✏️ Completa con tus datos:
+**Victor M. Sánchez Vega** · ORCID: [0009-0007-6830-0711](https://orcid.org/0009-0007-6830-0711)
+
+Si utilizas este material, cítalo como:
 
 ```
-[Nombre del autor] (2026). GeoAI para la Planeación Urbana Municipal [Notebook de Google Colab].
+Sánchez Vega, V. M. (2026). GeoAI para la Planeación Urbana Municipal [Notebook de Google Colab].
 Seminario Virtual INAFED – Inteligencia artificial aplicada a la planeación urbana.
 https://github.com/vicshezv/GeoAI-para-la-Planeaci-n-Urbana-Municipal
 ```
